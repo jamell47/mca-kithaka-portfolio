@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hon. Gabriel Kithaka AKA Kithaka Young— Candidate for MCA, Kamenu Ward</title>
+<meta name="description" content="Official campaign site of [Candidate Name], candidate for Member of County Assembly, Kamenu Ward, Kiambu County.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <div class="loader-mark">
+    <svg width="56" height="56" viewBox="0 0 56 56" fill="none"><path d="M4 40 L18 16 L28 30 L38 10 L52 34" stroke="url(#lg)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="56" y2="0"><stop stop-color="#2E6FF2"/><stop offset="1" stop-color="#C9A227"/></linearGradient></defs></svg>
+  </div>
+  <p>KAMENU &middot;2027</p>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark">K</span>
+      <span class="nav-logo-text">Kamenu<em>2027</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#manifesto" class="nav-link">Manifesto</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#testimonials" class="nav-link">Voices</a>
+      <a href="#news" class="nav-link">News</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#volunteer" class="nav-cta">Join the Campaign</a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#manifesto">Manifesto</a>
+  <a href="#projects">Projects</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#testimonials">Voices</a>
+  <a href="#news">News</a>
+  <a href="#contact">Contact</a>
+  <a href="#volunteer" class="mobile-cta">Join the Campaign</a>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <canvas id="bgCanvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Candidate for MCA &mdash; Kamenu Ward</p>
+      <h1 class="hero-title">Leadership You Can Trust.<br>Progress <span class="grad-text">Kamenu</span> Deserves.</h1>
+      <p class="hero-typed"><span id="typedText"></span><span class="cursor-blink">|</span></p>
+      <p class="hero-desc">Born on this ridge, raised on its markets and its footpaths. I'm asking Kamenu for the chance to turn our shared work of the last decade into a seat that answers to you &mdash; every road, every clinic, every shilling accounted for.</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary"><span>Meet the Candidate</span></a>
+        <a href="#manifesto" class="btn btn-ghost"><span>View Manifesto</span></a>
+        <a href="#contact" class="btn btn-outline"><span>Contact Team</span></a>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <div class="portrait-glow"></div>
+      <div class="portrait-frame">
+        <img src="candidate3.jpg" alt="Portrait of the candidate for MCA, Kamenu Ward" id="candidatePhoto">
+      </div>
+      <div class="portrait-badge">
+        <span class="badge-num">Est.</span>
+        <span class="badge-label">Kamenu<br>Ward</span>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span class="scroll-cue-line"></span>
+    <span>Scroll</span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">About the Candidate</p>
+    <h2>A life built alongside Kamenu, not apart from it</h2>
+  </div>
+  <div class="about-grid">
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">🎓</div>
+      <h3>Education</h3>
+      <p>Kamenu Primary &amp; KABAA HIGH, before a DIPLOMA in Shipping And Logistics &amp; Administration from the University of Nairobi.</p>
+    </div>
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">🧭</div>
+      <h3>Experience</h3>
+      <p>Twelve years in community organizing and county-level advocacy &mdash; from youth savings groups to water-project committees.</p>
+    </div>
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">🌱</div>
+      <h3>Leadership Journey</h3>
+      <p>Started as a village youth representative in 2015; served on the Ward Development Committee before stepping forward for MCA.</p>
+    </div>
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">🔭</div>
+      <h3>Vision</h3>
+      <p>A Kamenu where every household has passable roads, clean water, and a genuine stake in how ward funds are spent.</p>
+    </div>
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">🤝</div>
+      <h3>Mission</h3>
+      <p>Bring transparent, accountable representation to the Assembly &mdash; and bring the Assembly's decisions back to Kamenu's villages.</p>
+    </div>
+    <div class="glass-card about-card" data-reveal>
+      <div class="about-icon">⚖️</div>
+      <h3>Core Values</h3>
+      <p>Integrity, service, and consultation. Decisions made with residents, never simply announced to them.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section id="manifesto" class="section manifesto">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">The Manifesto</p>
+    <h2>Ten commitments to Kamenu Ward</h2>
+  </div>
+  <div class="manifesto-grid">
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🛣️</div><h3>Road Improvement</h3><p>Grading and graveling of key feeder roads linking villages to markets.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🚀</div><h3>Youth Empowerment</h3><p>Ward-level skills funds, apprenticeships, and access to the Hustler-style credit schemes.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🌸</div><h3>Women Empowerment</h3><p>Table-banking support and reserved seats on all ward tender committees.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🏥</div><h3>Healthcare</h3><p>Upgrading Kamenu Health Centre and stocking it reliably with essential medicine.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">📘</div><h3>Education</h3><p>Bursary transparency and infrastructure grants for local primary schools.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🛡️</div><h3>Security</h3><p>Solar streetlights on trading centres and support for Nyumba Kumi patrols.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">💧</div><h3>Clean Water</h3><p>Rehabilitating existing water pans and extending piped water to underserved villages.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🏪</div><h3>Business Support</h3><p>A modernised, weather-proof Kamenu market with fair, published stall fees.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">💻</div><h3>Digital Services</h3><p>A ward Huduma desk so residents don't travel to town for basic documents.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🌾</div><h3>Agriculture</h3><p>Subsidised inputs and a proper collection centre for tea and dairy farmers.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">🌳</div><h3>Environmental Conservation</h3><p>Riparian tree-planting along the ward's streams and gully-erosion control.</p></div>
+    <div class="glass-card tilt-card" data-reveal><div class="m-icon">📡</div><h3>Accountability</h3><p>Quarterly public ward-fund reports, published and read out at village barazas.</p></div>
+  </div>
+</section>
+
+<!-- PROJECTS / TIMELINE -->
+<section id="projects" class="section projects">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Upcoming Projects</p>
+    <h2>What's already in motion for Kamenu</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-progress">In Progress</span>
+        <h3>Kamenu&ndash;Gachie Feeder Road</h3>
+        <p>Grading and murram surfacing of the 4.2km stretch linking three villages to the main market.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:65%"></div></div>
+        <span class="eta">Expected completion: Q1 2027</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Trading Centre Street Lighting</h3>
+        <p>Solar-powered lighting along the two main trading centres to improve evening security.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:15%"></div></div>
+        <span class="eta">Expected completion: Q3 2027</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-progress">In Progress</span>
+        <h3>Health Centre Upgrade</h3>
+        <p>New maternity wing and a reliable cold-chain unit for Kamenu Health Centre.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:40%"></div></div>
+        <span class="eta">Expected completion: Q4 2027</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Scholarship Programme</h3>
+        <p>Ward-funded bursaries for 150 secondary and tertiary students, awarded transparently.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:10%"></div></div>
+        <span class="eta">Expected completion: Ongoing, annual</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Youth ICT Hub</h3>
+        <p>A shared digital hub with internet access, printers, and basic device-repair training.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:5%"></div></div>
+        <span class="eta">Expected completion: Q2 2028</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Market Modernisation</h3>
+        <p>Covered stalls, drainage, and a fair, published fee structure for Kamenu market.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:20%"></div></div>
+        <span class="eta">Expected completion: Q1 2028</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Water Pan Rehabilitation</h3>
+        <p>Desilting and lining of two existing water pans to secure dry-season supply.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:25%"></div></div>
+        <span class="eta">Expected completion: Q3 2027</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Drainage System</h3>
+        <p>Storm-water channels along the ridge roads to stop seasonal washouts.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:8%"></div></div>
+        <span class="eta">Expected completion: Q2 2028</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Sports Facilities</h3>
+        <p>A community pitch and small grandstand for the ward's youth football leagues.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:5%"></div></div>
+        <span class="eta">Expected completion: Q4 2028</span>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="glass-card timeline-card">
+        <span class="status status-planned">Planned</span>
+        <h3>Ridge Tree-Planting Drive</h3>
+        <p>50,000 indigenous seedlings along riparian land and eroded gullies.</p>
+        <div class="progress-bar"><div class="progress-fill" style="--w:30%"></div></div>
+        <span class="eta">Expected completion: Ongoing, annual</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Gallery</p>
+    <h2>Moments from across the ward</h2>
+  </div>
+  <div class="gallery-filters" data-reveal>
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="community">Community</button>
+    <button class="filter-btn" data-filter="youth">Youth</button>
+    <button class="filter-btn" data-filter="projects">Projects</button>
+  </div>
+  <div class="masonry" id="masonry">
+    <div class="masonry-item" data-cat="community" data-reveal><img loading="lazy" src="nb4.jpg" alt="Baraza meeting with residents"><div class="m-overlay"><span>Village Baraza, Kamenu Centre</span></div></div>
+    <div class="masonry-item" data-cat="youth" data-reveal><img loading="lazy" src="nb2.jpg" alt="Youth group meeting"><div class="m-overlay"><span>Youth Roundtable</span></div></div>
+    <div class="masonry-item" data-cat="projects" data-reveal><img loading="lazy" src="bg3.jpg" alt="Road grading works"><div class="m-overlay"><span>Feeder Road Grading</span></div></div>
+    <div class="masonry-item" data-cat="community" data-reveal><img loading="lazy" src="bg4.jpg" alt="Women's group table banking"><div class="m-overlay"><span>Women's Table Banking</span></div></div>
+    <div class="masonry-item" data-cat="projects" data-reveal><img loading="lazy" src="nb6.jpg" alt="Health centre visit"><div class="m-overlay"><span>Health Centre Walkthrough</span></div></div>
+    <div class="masonry-item" data-cat="youth" data-reveal><img loading="lazy" src="bg6.jpg" alt="Youth football match"><div class="m-overlay"><span>Ward Youth League</span></div></div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<!-- STATS -->
+<section class="section stats">
+  <div class="stats-grid">
+    <div class="stat-card glass-card" data-reveal><span class="stat-num" data-target="14000">0</span><span class="stat-suffix">+</span><p>Residents Reached</p></div>
+    <div class="stat-card glass-card" data-reveal><span class="stat-num" data-target="230">0</span><span class="stat-suffix">+</span><p>Meetings Held</p></div>
+    <div class="stat-card glass-card" data-reveal><span class="stat-num" data-target="18000">0</span><span class="stat-suffix">+</span><p>Trees Planted</p></div>
+    <div class="stat-card glass-card" data-reveal><span class="stat-num" data-target="1200">0</span><span class="stat-suffix">+</span><p>Youth Empowered</p></div>
+    <div class="stat-card glass-card" data-reveal><span class="stat-num" data-target="24">0</span><span class="stat-suffix"></span><p>Projects Proposed</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section testimonials">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Voices of Kamenu</p>
+    <h2>What residents are saying</h2>
+  </div>
+  <div class="testimonial-carousel" data-reveal>
+    <div class="testimonial-track" id="testimonialTrack">
+      <div class="glass-card testimonial-card">
+        <p>&ldquo;For the first time, someone came to our sub-village and actually listened before making promises.&rdquo;</p>
+        <div class="t-author"><span class="t-name">Resident, Kamenu Centre</span></div>
+      </div>
+      <div class="glass-card testimonial-card">
+        <p>&ldquo;Our table-banking group finally has a voice that understands what small women-led businesses need.&rdquo;</p>
+        <div class="t-author"><span class="t-name">Women's Group Leader</span></div>
+      </div>
+      <div class="glass-card testimonial-card">
+        <p>&ldquo;Youth here have been ignored for years. This campaign is the first to actually put numbers behind youth funding.&rdquo;</p>
+        <div class="t-author"><span class="t-name">Youth Representative</span></div>
+      </div>
+      <div class="glass-card testimonial-card">
+        <p>&ldquo;As a shop owner, I care about one thing: fair market fees. This is the first candidate to publish a plan for it.&rdquo;</p>
+        <div class="t-author"><span class="t-name">Business Owner, Kamenu Market</span></div>
+      </div>
+      <div class="glass-card testimonial-card">
+        <p>&ldquo;We've worked alongside this candidate on water projects for years &mdash; the follow-through has always been real.&rdquo;</p>
+        <div class="t-author"><span class="t-name">Community Elder</span></div>
+      </div>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news" class="section news">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">News &amp; Events</p>
+    <h2>Latest from the campaign trail</h2>
+  </div>
+  <div class="news-grid">
+    <article class="glass-card news-card" data-reveal>
+      <div class="news-img" style="background-image:url('images/n1.jpg')"></div>
+      <span class="news-date">12 July 2026</span>
+      <h3>Campaign launch draws hundreds to Kamenu Centre</h3>
+      <p>Residents from across the ward gathered to hear the campaign's founding pledges on roads and water.</p>
+      <a href="#" class="read-more">Read More →</a>
+    </article>
+    <article class="glass-card news-card" data-reveal>
+      <div class="news-img" style="background-image:url('images/n2.jpg')"></div>
+      <span class="news-date">2 July 2026</span>
+      <h3>Youth roundtable tackles unemployment and skills gaps</h3>
+      <p>A closed-door session with over 80 young people shaped the campaign's youth empowerment pillar.</p>
+      <a href="#" class="read-more">Read More →</a>
+    </article>
+    <article class="glass-card news-card" data-reveal>
+      <div class="news-img" style="background-image:url('images/n3.jpg')"></div>
+      <span class="news-date">21 June 2026</span>
+      <h3>Site visit to Kamenu Health Centre highlights urgent needs</h3>
+      <p>The visit informed the healthcare upgrade commitments now central to the manifesto.</p>
+      <a href="#" class="read-more">Read More →</a>
+    </article>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="section video-section" data-reveal>
+  <div class="video-wrap">
+    <div class="video-glass">
+      <button class="play-btn" id="playBtn" aria-label="Play campaign video">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M6 4 L20 12 L6 20 Z" fill="white"/></svg>
+      </button>
+      <p>Watch: Our Vision for Kamenu Ward</p>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEER -->
+<section id="volunteer" class="section volunteer" data-reveal>
+  <div class="volunteer-inner glass-card">
+    <h2>Kamenu's future is a team effort.</h2>
+    <p>Whether you can knock on doors, host a baraza, or simply share the message &mdash; there's a place for you in this campaign.</p>
+    <div class="volunteer-actions">
+      <a href="#contact" class="btn btn-primary"><span>Join Campaign</span></a>
+      <a href="#contact" class="btn btn-ghost"><span>Become a Volunteer</span></a>
+      <a href="#contact" class="btn btn-outline"><span>Donate</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Get in Touch</p>
+    <h2>Talk to the campaign team</h2>
+  </div>
+  <div class="contact-grid">
+    <form class="glass-card contact-form" data-reveal id="contactForm">
+      <div class="form-row">
+        <label>Name<input type="text" name="name" required placeholder="Your full name"></label>
+      </div>
+      <div class="form-row">
+        <label>Phone<input type="tel" name="phone" required placeholder="07XX XXX XXX"></label>
+      </div>
+      <div class="form-row">
+        <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
+      </div>
+      <div class="form-row">
+        <label>Message<textarea name="message" rows="4" required placeholder="How can the team help?"></textarea></label>
+      </div>
+      <button type="submit" class="btn btn-primary full-width"><span>Send Message</span></button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+    <div class="contact-info" data-reveal>
+      <div class="glass-card info-card">
+        <h3>Campaign Office</h3>
+        <p>Kamenu Trading Centre, next to the market square<br>Kiambu County, Kenya</p>
+      </div>
+      <div class="glass-card info-card">
+        <h3>Reach Us</h3>
+        <p>Phone: +254 718591056<br>WhatsApp: +254 718591056<br>Email: gabrielnjuki1994@gmail.com</p>
+      </div>
+      <div class="glass-card info-card">
+        <h3>Office Hours</h3>
+        <p>Monday &ndash; Saturday: 8:00am &ndash; 6:00pm<br>Sunday: By appointment</p>
+      </div>
+      <div class="glass-card map-card" id="mapCard">
+        <div class="map-placeholder">
+          <span class="map-pin">📍</span>
+          <p>Map of Kamenu Ward, Kiambu County</p>
+          <button type="button" class="map-btn" id="mapBtn">View Map</button>
+        </div>
+        <div class="map-frame" id="mapFrame" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="section social">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Follow the Campaign</p>
+    <h2>Stay connected everywhere</h2>
+  </div>
+  <div class="social-grid" data-reveal>
+    <a href="https://www.facebook.com/share/1HWU2fJG7H/" class="social-card"><span>Facebook</span></a>
+    <a href="https://www.instagram.com/gabrielformca_kamenu2027?igsh=MWdhNzlkMGdmMGlqMw==" class="social-card"><span>Instagram</span></a>
+    <a href="https://www.tiktok.com/@gabriel.for.mcaka?_r=1&_t=ZS-98g20JHCuG0" class="social-card"><span>TikTok</span></a>
+    <a href="https://youtube.com/@gabrielkithaka-l5i?si=8Q4OBAxYXHfXDcfN" class="social-card"><span>YouTube</span></a>
+    <a href="https://x.com/Gabriel4MCA_kam" class="social-card"><span>X</span></a>
+    <a href="https://wa.me/254786737865?text=Hello%20dear%20Kamenu%20resident!%20%F0%9F%91%8B%0A%0AThank%20you%20for%20reaching%20out.%20Your%20voice%20matters%2C%20and%20I%20would%20love%20to%20hear%20from%20you.%0A%0APlease%20share%20any%20ideas%2C%20concerns%2C%20challenges%2C%20or%20suggestions%20you%20have%20about%20our%20community.%20Whether%20it's%20roads%2C%20water%2C%20security%2C%20youth%20opportunities%2C%20healthcare%2C%20education%2C%20business%2C%20or%20any%20other%20issue%2C%20I'm%20here%20to%20listen.%0A%0AI%20may%20not%20reply%20immediately%2C%20but%20I%20will%20get%20back%20to%20you%20as%20soon%20as%20possible.%0A%0ATogether%2C%20let%27s%20build%20a%20stronger%2C%20safer%2C%20and%20more%20prosperous%20Kamenu%20Ward.%0A%0AThank%20you%20for%20your%20support!%0A%E2%80%94%20Gabriel%20Njuki%20Kithaka%0AAspiring%20MCA%2C%20Kamenu%20Ward"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="social-card">
+    <span>WhatsApp</span>
+</a>  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-wave"></div>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <span class="nav-logo-text">Kamenu<em>27</em></span>
+      <p>A ward where every road, clinic, and shilling is accounted for.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#about">About</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Campaign Office</h4>
+      <p>Kamenu Trading Centre<br>Kiambu County, Kenya</p>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Get updates from the campaign trail.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kamenu Ward Campaign. All rights reserved.</p>
+    <p class="designed-by">Site built with care for Kamenu Ward</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
